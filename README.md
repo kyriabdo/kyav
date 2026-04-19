@@ -1,4 +1,4 @@
-# KyAV — Kyria's Asset Viewer
+# KyAV - Kyria's Asset Viewer
 
 A viewer for **Black Desert Online** game assets. Browse and preview 3D models, animations, and objects directly from your PAZ files.
 
@@ -19,7 +19,7 @@ A viewer for **Black Desert Online** game assets. Browse and preview 3D models, 
 
 Head to the [Releases](../../releases) page and download the latest `.zip`.
 
-No installation needed — just run it.
+No installation needed - just run it.
 
 ---
 
@@ -41,4 +41,4 @@ KyAV is an unofficial fan-made tool and is not affiliated with, endorsed by, or 
 
 ---
 
-*Made by Kyria — a side project built for the BDO modding community.*
+*Made by Kyria - a side project built for the BDO modding community.*
